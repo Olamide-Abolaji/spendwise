@@ -1,0 +1,22 @@
+:root {
+  --bg: #f3f6f4;
+  --surface: #ffffff;
+  --ink: #14201b;
+  --muted: #5b6862;
+  --line: #e2e8e4;
+  --brand: #0f3d2e;
+  --brand-ink: #e8f4ee;
+  --accent: #1e7a52;
+  --mint: #bdf2d3;
+  --danger: #b3321f;
+  --danger-bg: #fdeeea;
+
+  --font: Inter, "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif;
+
+  --space-1: 4px; --space-2: 8px; --space-3: 12px; --space-4: 16px;
+  --space-5: 24px; --space-6: 32px; --space-7: 48px;
+
+  --radius-sm: 8px; --radius-md: 12px; --radius-lg: 20px;
+
+  --sidebar-w: 248px;
+}
