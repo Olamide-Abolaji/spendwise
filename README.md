@@ -1,5 +1,31 @@
 # SpendWise 💚
 
+
+# Prompt
+You are a senior frontend engineer and product designer.
+
+We are building SpendWise, a modern personal expense tracking web application for students, young professionals and freelancers in Nigeria.
+
+Technology: React, Vite, JavaScript, CSS and Browser Local Storage.
+
+Requirements:
+1. Professional financial dashboard.
+2. Total expenses, monthly spending and transaction counts.
+3. Add expenses with amount, description, category and date.
+4. Edit and delete transactions.
+5. Transaction history.
+6. Category-based spending analytics.
+7. Nigerian Naira as default currency.
+8. Persist transactions using browser Local Storage.
+9. Responsive desktop and mobile interface.
+10. Sensible validation and empty states.
+
+Design: Clean modern fintech interface, sidebar navigation, attractive summary cards, clear charts and transaction tables, consistent typography and spacing.
+
+Build from scratch, propose the component structure and implementation plan, and explain your approach. Build maintainable reusable components without unnecessary dependencies.
+
+
+
 ### Personal Expense Tracker – Take Control of Your Spending
 
 SpendWise is a modern, responsive personal expense tracking application designed to help individuals monitor their daily expenses, organise transactions and understand their spending habits.
